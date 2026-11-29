@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <style>g { display: none } g:target { display: inline }</style>
+  <g id="teams" fill="none" stroke="#164b3d" stroke-width="2">
+    <path d="M32 22v10M16 42V32h32v10M32 32v10"/>
+    <circle cx="32" cy="17" r="5" fill="#a53d2c" stroke="none"/>
+    <circle cx="16" cy="46" r="4"/><circle cx="32" cy="46" r="4"/><circle cx="48" cy="46" r="4"/>
+  </g>
+  <g id="delivery" fill="none" stroke="#164b3d" stroke-width="2">
+    <path d="m15 43 12-17 10 7 12-15m-9 0h9v9"/>
+    <circle cx="15" cy="43" r="4" fill="#a53d2c" stroke="none"/>
+    <path d="M16 50h34"/>
+  </g>
+  <g id="data" fill="none" stroke="#164b3d" stroke-width="2">
+    <path d="M15 15v34h35M22 42V32h6v10M33 42V26h6v16"/>
+    <path d="M44 42V19h6v23" stroke="#a53d2c"/>
+  </g>
+</svg>
